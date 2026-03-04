@@ -1,0 +1,17 @@
+[
+  {
+    "op": "replace",
+    "path": "/office_address",
+    "value": "78 Innovation Drive, Bengaluru."
+  },
+  {
+    "op": "replace",
+    "path": "/business_hours/start",
+    "value": "09:30"
+  },
+  {
+    "op": "replace",
+    "path": "/business_hours/end",
+    "value": "17:30"
+  }
+]

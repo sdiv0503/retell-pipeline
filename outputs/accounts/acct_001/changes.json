@@ -1,0 +1,35 @@
+[
+  {
+    "op": "remove",
+    "path": "/emergency_routing_rules/0/team"
+  },
+  {
+    "op": "remove",
+    "path": "/emergency_routing_rules/0/hours"
+  },
+  {
+    "op": "replace",
+    "path": "/emergency_routing_rules/0/phone",
+    "value": "+91-91234-56789"
+  },
+  {
+    "op": "replace",
+    "path": "/emergency_routing_rules/0/contact",
+    "value": "Emergency Contact"
+  },
+  {
+    "op": "replace",
+    "path": "/business_hours/end",
+    "value": "18:00"
+  },
+  {
+    "op": "replace",
+    "path": "/business_hours/start",
+    "value": "08:30"
+  },
+  {
+    "op": "replace",
+    "path": "/office_address",
+    "value": "45 Industrial Park Rd, Chicago, IL."
+  }
+]

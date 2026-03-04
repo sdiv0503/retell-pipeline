@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/*.log
+logs/*.json
+
+# Dataset (confidential / large)
+dataset/*.wav
+dataset/*.mp3
+dataset/*.m4a
+
+# Output artifacts (regenerated)
+outputs/accounts/*/v1/memo.json
+outputs/accounts/*/v2/memo.json
+outputs/accounts/*/v1/agent_spec.json
+outputs/accounts/*/v2/agent_spec.json
+outputs/batch_report.json
+
+# Temporary
+*.tmp
+*.cache
